@@ -42,3 +42,5 @@ models/
 worlds/
 Blender-Assets/*.blend
 Blender-Assets/**/*.blend
+*.laz
+*.tif
